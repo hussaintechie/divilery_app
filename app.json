@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "DeliveryBoyApp",
+    "slug": "deliveryboyapp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "",
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "web": {
+      "favicon": ""
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "scheme": "deliveryboyapp"
+  }
+}
